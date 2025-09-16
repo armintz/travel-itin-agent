@@ -29,6 +29,7 @@ configs/*.toml
 # --- Caches ---
 .cache/
 *.sqlite
+data/cache/
 
 # --- OSRM data (large) ---
 osrm-data/
